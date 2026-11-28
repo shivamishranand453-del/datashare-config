@@ -1,1 +1,1 @@
-wss://test
+wss://rim-emacs-usd-apparent.trycloudflare.com
